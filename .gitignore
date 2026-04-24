@@ -1,0 +1,6 @@
+__pycache__/
+build/
+installer/
+create_exe.bat
+create_installer.iss
+FaceDetector.spec
